@@ -195,7 +195,7 @@ const GeofencingPage = () => {
                 </div>
                 <div className="bg-[#FFF4E5]/30 rounded-2xl border border-orange-100/50 p-5 space-y-4">
                   <div><span className="text-[10px] font-bold text-gray-400 uppercase tracking-wider block mb-1">Office Identifier</span><h4 className="font-mono text-sm font-black text-gray-700 tracking-wide">{selectedOfficeId}</h4></div>
-                  <div><span className="text-[10px] font-bold text-gray-400 uppercase tracking-wider block mb-1">Campus Hub Label</span><h4 className="font-black text-[#F9A825] text-lg leading-tight">{activeOffice.name} Campus</h4></div>
+                  <div><span className="text-[10px] font-bold text-gray-400 uppercase tracking-wider block mb-1">Hub Label</span><h4 className="font-black text-[#F9A825] text-lg leading-tight">{activeOffice.name} Campus</h4></div>
                 </div>
                 <div className="p-2 space-y-3.5">
                   <div className="flex justify-between text-xs font-semibold"><span className="text-gray-400">📍 Fence Radius Check:</span><span className="text-gray-800 font-bold">{activeOffice.radius} meters</span></div>
